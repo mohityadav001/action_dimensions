@@ -1,3 +1,4 @@
+
 # Core
 numpy
 pandas
@@ -15,7 +16,7 @@ opencv-python-headless
 # Deep-learning models (AlexNet, RT-DETR, ViTPose)
 torch
 torchvision
-transformers<5        # notebook 08 was run with transformers 4.57.6
+transformers==4.57.6
 
 # Motion-energy model (notebook 03)
 pymoten
