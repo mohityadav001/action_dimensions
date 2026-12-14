@@ -32,7 +32,6 @@ video-rdm-analysis/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
-├── figures/                                  # example outputs shown below
 └── notebooks/
     ├── 01_Feature_extraction_Alexnet.ipynb   # control model: Conv1 + FC8
     ├── 02_GIST.ipynb                         # control model: GIST
