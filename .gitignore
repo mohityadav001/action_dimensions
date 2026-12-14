@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and large results (not tracked)
+data/
+results/
+*.mp4
+*.avi
+*.mov
+*.mkv
+ws.csv
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
