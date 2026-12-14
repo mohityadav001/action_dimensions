@@ -48,16 +48,16 @@ Notebooks 01–05 are independent of each other and can be run in any order. Not
 
 ## Notebooks
 
-| #   | Notebook                        | What it does                                                                                                                           | Main output                                                        |
-| --- | ------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
-| 01  | `01_Feature_extraction_Alexnet` | Pretrained AlexNet on every 5th frame; averages **Conv1** (low-level) and **FC8** (high-level) activations per video; Euclidean RDMs   | `conv1_rdm.npy`, `fc8_rdm.npy`                                     |
-| 02  | `02_GIST`                       | GIST descriptor (32 Gabor filters, 4 × 4 grid → 512 features) from 5 frames per video; Euclidean RDM                                   | `RDM_gist_euclidean_raw.npy` (+ z-scored version)                  |
-| 03  | `03_Motion_Energy_v3`           | Motion-energy filter pyramid (`pymoten`, 1840 filters) on luminance movies; mean over time; Euclidean RDM                              | `rdm_raw_normalized.npy`, `rdm_zscored_normalized.npy`             |
-| 04  | `04_Body_posture_rdm`           | RT-DETR person detection + ViTPose keypoints → 43 posture features (normalised coordinates, 8 joint angles, trunk lean); Euclidean RDM | `rdm.npy`, `features_raw.npy`                                      |
-| 05  | `05_Dimension_weight_RDM`       | Euclidean RDM from the 768 × 28 dimension weights, plus one RDM per dimension                                                          | `rdm_euclidean_768x768.npy`, `rdm_0.npy … rdm_27.npy`              |
-| 06  | `06_similarity_all_copy`        | Spearman correlation of each control RDM with the 28-D RDM; permutation test (1000 shuffles)                                           | `similarity_summary.csv`, bar plot                                 |
-| 07  | `07_similarity_all_per_dim`     | Same, separately for each dimension (the saved run covers the first 5)                                                                 | `similarity_summary_all_dims_new2.csv`, one bar plot per dimension |
-| 08  | `08_Pose_extraction_vitpose`    | _Standalone._ Saves all detected persons' ViTPose keypoints per video as JSON (run on a different video set)                           | one `.json` per video                                              |
+| #   | Notebook                                        | What it does                                                                                                                           | Main output                                                        |
+| --- | ----------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
+| 01  | `01_Feature_extraction_Alexnet`                 | Pretrained AlexNet on every 5th frame; averages **Conv1** (low-level) and **FC8** (high-level) activations per video; Euclidean RDMs   | `conv1_rdm.npy`, `fc8_rdm.npy`                                     |
+| 02  | `02_GIST`                                       | GIST descriptor (32 Gabor filters, 4 × 4 grid → 512 features) from 5 frames per video; Euclidean RDM                                   | `RDM_gist_euclidean_raw.npy` (+ z-scored version)                  |
+| 03  | `03_Motion_Energy_v3`                           | Motion-energy filter pyramid (`pymoten`, 1840 filters) on luminance movies; mean over time; Euclidean RDM                              | `rdm_raw_normalized.npy`, `rdm_zscored_normalized.npy`             |
+| 04  | `04_Body_posture_rdm`                           | RT-DETR person detection + ViTPose keypoints → 43 posture features (normalised coordinates, 8 joint angles, trunk lean); Euclidean RDM | `rdm.npy`, `features_raw.npy`                                      |
+| 05  | `05_Dimension_weight_RDM`                       | Euclidean RDM from the 768 × 28 dimension weights, plus one RDM per dimension                                                          | `rdm_euclidean_768x768.npy`, `rdm_0.npy … rdm_27.npy`              |
+| 06  | `06_similarity_28-dimensional action space`     | Spearman correlation of each control RDM with the 28-D RDM; permutation test (1000 shuffles)                                           | `similarity_summary.csv`, bar plot                                 |
+| 07  | `07_similarity_per-28-dimensional action space` | Same, separately for each dimension                                                                                                    | `similarity_summary_all_dims_new2.csv`, one bar plot per dimension |
+| 08  | `08_Pose_extraction_vitpose`                    | _Standalone._ Saves all detected persons' ViTPose keypoints per video as JSON (run on a different video set)                           | one `.json` per video                                              |
 
 ## Data
 
